@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Saya</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0f0f1a, #1a1a2e);
+      color: #fff;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+      color: #8e44ff;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    header a {
+      text-decoration: none;
+      color: #fff;
+      background: #8e44ff;
+      padding: 0.7rem 1.5rem;
+      border-radius: 50px;
+      transition: 0.3s;
+    }
+
+    header a:hover {
+      background: #6c2ed9;
+      transform: scale(1.05);
+    }
+
+    section {
+      padding: 4rem 10%;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 2rem;
+      font-size: 2rem;
+      color: #8e44ff;
+    }
+
+    .education, .portfolio, .contact {
+      display: grid;
+      gap: 2rem;
+    }
+
+    .edu-card, .project, .contact-card {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 1.5rem;
+      border-radius: 15px;
+      transition: 0.3s;
+    }
+
+    .edu-card:hover, .project:hover, .contact-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 15px #8e44ff;
+    }
+
+    .portfolio {
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+
+    ul {
+      padding-left: 1.2rem;
+    }
+
+    .contact {
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      text-align: center;
+    }
+
+    a.link {
+      color: #8e44ff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    a.link:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+    }
+  </style>
+</head>
+<body>
+  <!-- Hero Section -->
+  <header>
+    <h1 data-aos="fade-down">Halo, Saya <span style="color:#fff">Krisnayana Pandya Firmansyah</span></h1>
+    <p data-aos="fade-up">Siswa SMK TKJ | Web Developer </p>
+    <a href="#about" data-aos="zoom-in">Lihat Portofolio</a>
+  </header>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2 data-aos="fade-right">Tentang Saya</h2>
+    <p style="text-align:center; max-width:700px; margin:auto;" data-aos="fade-up">
+      Saya adalah siswa kelas 12 jurusan TKJ yang memiliki impian sederhana yaitu membuat web atau aplikasi 
+      yang bermanfaat bagi masyarakat Indonesia. Impian ini mungkin bukan hal yang mudah tetapi dari kalimat 
+      "tidak ada yang tidak mungkin" maka dari itu saya mencoba dan berusaha.
+    </p>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education">
+    <h2 data-aos="fade-left">Pendidikan</h2>
+    <div class="education">
+      <div class="edu-card" data-aos="fade-up">
+        <p><strong>2013–2014:</strong> SD Ngotet, Rembang (Kelas 1–2)</p>
+      </div>
+      <div class="edu-card" data-aos="fade-up" data-aos-delay="100">
+        <p><strong>2015–2016:</strong> SD Madureso, Temanggung (Kelas 3–4)</p>
+      </div>
+      <div class="edu-card" data-aos="fade-up" data-aos-delay="200">
+        <p><strong>2017–2018:</strong> SD Negeri 1 Jampiroso, Temanggung (Kelas 5–6)</p>
+      </div>
+      <div class="edu-card" data-aos="fade-up" data-aos-delay="300">
+        <p><strong>2019–2022:</strong> SMP Negeri 1 Temanggung</p>
+      </div>
+      <div class="edu-card" data-aos="fade-up" data-aos-delay="400">
+        <p><strong>2022–2025:</strong> SMK Negeri 2 Temanggung (Jurusan TKJ)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio">
+    <h2 data-aos="fade-right">Kemampuan</h2>
+    <div class="portfolio">
+      <div class="project" data-aos="zoom-in">
+        <h3>Hard Skills</h3>
+        <ul>
+          <li>Instalasi & konfigurasi jaringan komputer</li>
+          <li>Perakitan & perbaikan perangkat keras (hardware)</li>
+          <li>Instalasi sistem operasi & software (Windows/Linux)</li>
+          <li>Microsoft Office (Word, Excel, PowerPoint)</li>
+        </ul>
+      </div>
+      <div class="project" data-aos="zoom-in" data-aos-delay="200">
+        <h3>Soft Skills</h3>
+        <ul>
+          <li>Kerja sama tim</li>
+          <li>Komunikasi efektif</li>
+          <li>Problem solving</li>
+          <li>Disiplin & tanggung jawab</li>
+          <li>Berpikir kritis & logis</li>
+          <li>Manajemen waktu</li>
+          <li>Ketekunan & Kesabaran </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2 data-aos="fade-left">Kontak Saya</h2>
+    <div class="contact">
+      <div class="contact-card" data-aos="fade-up">
+        <p><strong>Email:</strong><br><a href="mailto:krisfirm08@gmail.com" class="link">krisfirm08@gmail.com</a></p>
+      </div>
+      <div class="contact-card" data-aos="fade-up" data-aos-delay="150">
+        <p><strong>Telepon:</strong><br><a href="tel:082134961742" class="link">082134961742</a></p>
+      </div>
+      <div class="contact-card" data-aos="fade-up" data-aos-delay="300">
+        <p><strong>Instagram:</strong><br><a href="https://instagram.com/krisfirm" target="_blank" class="link">@kris.firm</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 RYNX. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Init AOS -->
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+  </script>
+</body>
+</html>
